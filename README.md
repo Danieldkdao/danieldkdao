@@ -2,20 +2,19 @@
 
 # Hi! I'm Daniel Dao!
 
-### Student developer, product builder, and STEM researcher from Lawrence, Kansas
+### Developer, product builder, and STEM researcher from Lawrence, Kansas
 
 I build ambitious, useful software at the intersection of  
 **artificial intelligence, education, productivity, mathematics, and community.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Danieldkdao-181717?style=for-the-badge&logo=github)](https://github.com/Danieldkdao)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Dao-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-dao-192037396)
-[![YouTube](https://img.shields.io/badge/YouTube-Daniel_Dao-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@DanielDao-v9u)
+[![YouTube](https://img.shields.io/badge/YouTube-Daniel_Dao-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Danieldkdao)
 
 </div>
 
 ## 🚀 About Me
 
-I'm a student developer who enjoys turning ideas into polished, real-world products. My projects range from AI-powered productivity tools and educational platforms to real-time coding experiences, mathematical collaboration tools, and automation software.
+I'm a developer who enjoys turning ideas into polished, real-world products. My projects range from AI-powered productivity tools and educational platforms to real-time coding experiences, mathematical collaboration tools, and automation software.
 
 - 🤖 Exploring AI agents, tool calling, streaming interfaces, and intelligent workflows
 - 📱 Building full-stack experiences across the web and mobile devices
@@ -76,5 +75,4 @@ I'm a student developer who enjoys turning ideas into polished, real-world produ
 I'm always interested in discussing interesting ideas, topics, and projects that can help me learn new skills and push the boundaries of what I can do. Please reach out if you want to connect or discuss some topics!
 
 [![Email](https://img.shields.io/badge/Reach_out_via_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danieldkdao@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-dao-192037396)
-[![YouTube](https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@DanielDao-v9u)
+[![YouTube](https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Danieldkdao)
