@@ -62,7 +62,7 @@ I'm a developer who enjoys turning ideas into polished, real-world products. My 
 
 </div>
 
-## ⏱️ Hack Club Coding Stats
+## ⏱️ Coding Stats
 
 <div align="center">
 
